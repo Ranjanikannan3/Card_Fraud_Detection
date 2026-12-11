@@ -1,0 +1,1201 @@
+amount,merchant,time,device,fraud
+121.45,Travel,Night,Desktop,Yes
+53.82,Clothing,Evening,POS Terminal,No
+142.33,Fuel,Evening,POS Terminal,No
+115.2,Electronics,Morning,Desktop,No
+47.88,Travel,Night,Mobile,No
+77.54,Electronics,Morning,Desktop,No
+27.34,Travel,Afternoon,POS Terminal,No
+27.09,Electronics,Afternoon,Mobile,No
+86.63,Restaurant,Evening,POS Terminal,No
+114.52,Travel,Afternoon,Mobile,No
+93.37,Electronics,Evening,Mobile,No
+43.21,Travel,Evening,Desktop,No
+41.07,Online Shopping,Evening,Desktop,No
+40.59,Restaurant,Afternoon,Desktop,No
+20.84,Electronics,Night,Mobile,Yes
+37.97,Electronics,Evening,Mobile,No
+31.1,Online Shopping,Evening,Mobile,Yes
+36.64,Grocery,Afternoon,Tablet,No
+50.21,Grocery,Afternoon,Tablet,No
+17.74,Online Shopping,Morning,Mobile,No
+164.74,Clothing,Afternoon,Tablet,No
+24.35,Online Shopping,Afternoon,Desktop,No
+66.82,Restaurant,Afternoon,Mobile,No
+66.54,Pharmacy,Evening,POS Terminal,No
+63.59,Online Shopping,Morning,Desktop,Yes
+189.39,Restaurant,Morning,Mobile,No
+16.94,Grocery,Evening,POS Terminal,No
+71.27,Grocery,Afternoon,POS Terminal,No
+23.54,Restaurant,Night,Desktop,No
+32.45,Electronics,Afternoon,Mobile,Yes
+22.64,Pharmacy,Morning,POS Terminal,No
+245.36,Online Shopping,Evening,Mobile,No
+24.04,Grocery,Morning,POS Terminal,No
+25.34,Fuel,Evening,POS Terminal,No
+31.29,Electronics,Afternoon,Desktop,No
+63.22,Grocery,Night,Desktop,No
+165.69,Pharmacy,Afternoon,POS Terminal,No
+201.42,Online Shopping,Morning,Mobile,No
+236.3,Clothing,Morning,Mobile,No
+180.29,Grocery,Night,Desktop,No
+47.52,Travel,Afternoon,POS Terminal,Yes
+9.56,Electronics,Evening,Mobile,No
+41.1,Online Shopping,Morning,Desktop,No
+82.7,Online Shopping,Morning,Mobile,No
+170.17,Fuel,Evening,Desktop,No
+63.44,Clothing,Evening,Mobile,No
+269.16,Grocery,Night,Mobile,No
+71.4,Travel,Evening,Desktop,No
+47.55,Pharmacy,Morning,POS Terminal,No
+25.91,Pharmacy,Afternoon,Desktop,No
+18.28,Pharmacy,Morning,Desktop,No
+39.92,Travel,Morning,Mobile,No
+105.71,Pharmacy,Morning,Mobile,No
+44.59,Electronics,Morning,Mobile,Yes
+129.13,Grocery,Evening,Mobile,No
+29.57,Fuel,Night,Desktop,Yes
+207.96,Electronics,Morning,Mobile,No
+21.21,Grocery,Afternoon,Mobile,No
+120.1,Grocery,Morning,POS Terminal,No
+57.09,Clothing,Evening,POS Terminal,No
+190.71,Grocery,Afternoon,Desktop,No
+39.8,Fuel,Afternoon,Desktop,No
+113.78,Fuel,Afternoon,Mobile,No
+164.85,Fuel,Afternoon,Tablet,No
+240.41,Restaurant,Afternoon,Mobile,No
+30.18,Travel,Evening,Desktop,No
+57.96,Electronics,Night,Tablet,No
+14.35,Grocery,Morning,Tablet,No
+93.87,Clothing,Evening,POS Terminal,No
+30.86,Clothing,Evening,Mobile,No
+7.79,Grocery,Evening,Desktop,No
+9.45,Travel,Afternoon,POS Terminal,No
+74.67,Grocery,Morning,Mobile,No
+66.55,Travel,Afternoon,Tablet,No
+47.96,Electronics,Afternoon,Mobile,No
+192.33,Clothing,Afternoon,Desktop,No
+55.13,Clothing,Afternoon,POS Terminal,No
+394.85,Online Shopping,Morning,POS Terminal,No
+59.84,Grocery,Evening,Desktop,No
+27.8,Pharmacy,Afternoon,Mobile,No
+7.66,Clothing,Morning,POS Terminal,No
+61.41,Electronics,Morning,POS Terminal,No
+46.87,Pharmacy,Morning,Mobile,No
+43.56,Electronics,Evening,POS Terminal,Yes
+15.49,Grocery,Evening,Desktop,No
+64.59,Grocery,Night,POS Terminal,No
+172.53,Pharmacy,Morning,Mobile,No
+25.66,Pharmacy,Evening,Mobile,No
+76.24,Online Shopping,Evening,POS Terminal,No
+120.19,Grocery,Evening,POS Terminal,No
+78.55,Electronics,Afternoon,POS Terminal,No
+40.8,Restaurant,Night,Mobile,No
+75.63,Online Shopping,Night,Desktop,No
+57.91,Fuel,Morning,Desktop,No
+53.41,Fuel,Evening,Desktop,No
+21.12,Fuel,Evening,Mobile,No
+24.1,Fuel,Morning,Desktop,No
+92.42,Online Shopping,Evening,Desktop,No
+496.72,Restaurant,Evening,Desktop,No
+52.03,Online Shopping,Night,POS Terminal,No
+96.13,Travel,Evening,Mobile,No
+42.0,Grocery,Afternoon,Mobile,No
+15.32,Travel,Evening,Mobile,No
+4.39,Grocery,Morning,Desktop,No
+81.07,Clothing,Afternoon,POS Terminal,No
+106.93,Fuel,Morning,Desktop,No
+218.02,Grocery,Evening,Mobile,No
+180.05,Pharmacy,Morning,POS Terminal,No
+206.44,Grocery,Afternoon,POS Terminal,No
+14.43,Electronics,Morning,POS Terminal,No
+27.98,Restaurant,Afternoon,Desktop,No
+44.02,Pharmacy,Evening,Desktop,No
+95.9,Grocery,Afternoon,Mobile,No
+50.7,Restaurant,Night,POS Terminal,No
+25.65,Online Shopping,Afternoon,POS Terminal,No
+117.35,Clothing,Morning,Desktop,No
+64.06,Grocery,Afternoon,POS Terminal,No
+64.16,Grocery,Evening,Mobile,No
+74.36,Online Shopping,Evening,Desktop,No
+100.21,Clothing,Night,POS Terminal,No
+214.74,Restaurant,Evening,Desktop,No
+38.08,Electronics,Evening,Tablet,No
+108.93,Grocery,Afternoon,POS Terminal,No
+161.3,Clothing,Evening,Mobile,No
+79.91,Travel,Evening,POS Terminal,No
+16.28,Grocery,Evening,Mobile,No
+67.05,Pharmacy,Evening,Tablet,No
+68.62,Online Shopping,Morning,POS Terminal,No
+173.86,Grocery,Night,Mobile,No
+38.69,Pharmacy,Night,Mobile,No
+21.19,Fuel,Night,Mobile,No
+312.56,Fuel,Evening,Tablet,No
+12.54,Fuel,Evening,Mobile,No
+225.36,Clothing,Morning,Desktop,No
+63.48,Electronics,Afternoon,Mobile,No
+25.35,Restaurant,Evening,POS Terminal,No
+82.25,Pharmacy,Afternoon,Mobile,No
+29.76,Travel,Evening,Desktop,No
+75.74,Fuel,Night,Mobile,No
+92.88,Travel,Afternoon,POS Terminal,No
+37.71,Online Shopping,Night,POS Terminal,No
+38.05,Restaurant,Evening,Mobile,No
+27.04,Restaurant,Night,Mobile,Yes
+46.02,Electronics,Afternoon,Mobile,No
+133.19,Grocery,Afternoon,Mobile,No
+94.67,Electronics,Afternoon,Mobile,Yes
+45.65,Grocery,Morning,POS Terminal,No
+22.9,Fuel,Evening,Desktop,No
+24.92,Fuel,Afternoon,Mobile,No
+21.08,Fuel,Morning,POS Terminal,No
+69.16,Grocery,Morning,Mobile,Yes
+8.08,Electronics,Morning,Mobile,No
+59.39,Restaurant,Evening,Desktop,No
+25.56,Online Shopping,Evening,Mobile,No
+248.99,Clothing,Evening,Desktop,No
+79.53,Travel,Evening,Mobile,No
+72.94,Fuel,Morning,Mobile,No
+228.05,Grocery,Evening,Mobile,No
+55.16,Fuel,Evening,POS Terminal,No
+18.04,Online Shopping,Afternoon,Mobile,Yes
+55.13,Grocery,Evening,POS Terminal,No
+48.02,Pharmacy,Evening,Desktop,No
+11.96,Online Shopping,Evening,Mobile,Yes
+56.43,Online Shopping,Night,Mobile,No
+163.08,Restaurant,Evening,Mobile,No
+65.67,Travel,Afternoon,POS Terminal,Yes
+32.01,Travel,Afternoon,Desktop,No
+20.73,Fuel,Morning,Tablet,No
+20.33,Electronics,Night,POS Terminal,No
+49.4,Online Shopping,Afternoon,POS Terminal,No
+20.93,Online Shopping,Evening,POS Terminal,No
+183.71,Pharmacy,Morning,POS Terminal,No
+242.41,Grocery,Afternoon,POS Terminal,No
+112.57,Fuel,Evening,Mobile,No
+118.19,Online Shopping,Afternoon,POS Terminal,No
+78.35,Fuel,Morning,Mobile,No
+51.95,Clothing,Morning,Mobile,No
+38.63,Electronics,Morning,Mobile,No
+101.05,Electronics,Afternoon,Mobile,No
+45.25,Restaurant,Afternoon,Mobile,No
+21.23,Pharmacy,Night,POS Terminal,No
+37.84,Grocery,Afternoon,Mobile,No
+38.59,Pharmacy,Afternoon,Desktop,No
+26.23,Grocery,Evening,POS Terminal,No
+48.17,Fuel,Evening,Mobile,No
+18.44,Clothing,Night,Mobile,No
+87.55,Pharmacy,Afternoon,Mobile,No
+24.08,Online Shopping,Night,POS Terminal,No
+26.13,Electronics,Morning,Mobile,No
+47.26,Travel,Afternoon,Desktop,No
+79.92,Restaurant,Morning,Mobile,No
+20.53,Clothing,Evening,Mobile,No
+115.98,Grocery,Night,Mobile,No
+72.64,Restaurant,Afternoon,Mobile,No
+80.16,Travel,Afternoon,Tablet,No
+36.18,Fuel,Afternoon,Mobile,No
+61.03,Travel,Morning,POS Terminal,No
+43.93,Online Shopping,Night,Mobile,Yes
+49.89,Restaurant,Morning,Mobile,No
+139.63,Clothing,Evening,Mobile,No
+14.86,Online Shopping,Night,Desktop,No
+16.55,Online Shopping,Morning,POS Terminal,No
+36.22,Travel,Afternoon,POS Terminal,No
+49.74,Clothing,Evening,Mobile,No
+109.97,Online Shopping,Night,Desktop,No
+54.74,Fuel,Afternoon,Mobile,No
+75.34,Online Shopping,Evening,Desktop,No
+22.46,Electronics,Night,POS Terminal,No
+92.46,Grocery,Morning,Mobile,No
+9.1,Clothing,Afternoon,Mobile,No
+132.78,Online Shopping,Evening,Mobile,No
+34.86,Fuel,Morning,Tablet,No
+97.1,Online Shopping,Night,Desktop,No
+28.56,Restaurant,Evening,Desktop,No
+79.19,Clothing,Evening,POS Terminal,No
+16.93,Travel,Afternoon,POS Terminal,No
+79.68,Online Shopping,Afternoon,Mobile,No
+31.57,Electronics,Night,POS Terminal,Yes
+51.12,Fuel,Evening,POS Terminal,No
+25.13,Grocery,Night,Mobile,No
+184.94,Restaurant,Night,Desktop,Yes
+59.97,Grocery,Afternoon,POS Terminal,No
+43.16,Grocery,Morning,POS Terminal,No
+31.26,Restaurant,Evening,Tablet,No
+124.91,Restaurant,Evening,Mobile,No
+84.92,Restaurant,Morning,Desktop,No
+165.34,Travel,Evening,POS Terminal,No
+44.51,Travel,Afternoon,POS Terminal,No
+73.64,Pharmacy,Morning,Mobile,No
+44.68,Grocery,Afternoon,Mobile,No
+44.38,Online Shopping,Morning,POS Terminal,No
+176.7,Pharmacy,Evening,Desktop,No
+50.63,Online Shopping,Evening,Mobile,No
+34.41,Restaurant,Morning,Mobile,No
+129.82,Grocery,Morning,Mobile,No
+33.88,Fuel,Morning,POS Terminal,No
+6.8,Fuel,Night,POS Terminal,No
+15.16,Electronics,Afternoon,Desktop,No
+38.48,Restaurant,Evening,POS Terminal,No
+23.38,Online Shopping,Afternoon,Desktop,No
+74.54,Pharmacy,Afternoon,Desktop,No
+93.5,Fuel,Evening,Desktop,Yes
+91.93,Electronics,Evening,POS Terminal,No
+103.3,Restaurant,Night,Desktop,No
+192.9,Online Shopping,Evening,Mobile,No
+50.05,Electronics,Morning,Desktop,No
+379.7,Fuel,Morning,Mobile,No
+29.77,Online Shopping,Night,Mobile,Yes
+19.77,Grocery,Evening,Mobile,No
+106.18,Travel,Afternoon,POS Terminal,Yes
+87.85,Fuel,Night,Mobile,No
+58.76,Grocery,Afternoon,POS Terminal,No
+92.34,Online Shopping,Afternoon,Mobile,No
+34.77,Pharmacy,Afternoon,Desktop,No
+47.19,Online Shopping,Night,POS Terminal,No
+70.57,Restaurant,Afternoon,Desktop,No
+239.54,Fuel,Afternoon,Mobile,No
+37.33,Online Shopping,Morning,Mobile,No
+94.89,Electronics,Night,POS Terminal,No
+74.97,Grocery,Afternoon,POS Terminal,No
+74.38,Grocery,Evening,Mobile,No
+107.39,Travel,Afternoon,POS Terminal,Yes
+299.76,Travel,Night,Mobile,No
+8.94,Electronics,Evening,Mobile,No
+20.41,Clothing,Night,POS Terminal,No
+92.03,Pharmacy,Morning,Mobile,No
+155.71,Restaurant,Evening,POS Terminal,No
+30.76,Fuel,Evening,Mobile,No
+75.16,Fuel,Morning,POS Terminal,No
+53.58,Online Shopping,Evening,Mobile,No
+14.15,Grocery,Afternoon,Desktop,No
+115.01,Electronics,Morning,Mobile,No
+95.51,Travel,Morning,POS Terminal,No
+79.29,Online Shopping,Afternoon,Desktop,No
+29.3,Clothing,Morning,POS Terminal,No
+18.21,Clothing,Night,Mobile,No
+39.66,Grocery,Morning,POS Terminal,No
+118.97,Restaurant,Afternoon,Mobile,No
+20.95,Fuel,Afternoon,Mobile,No
+110.47,Pharmacy,Evening,Tablet,No
+87.59,Clothing,Evening,Mobile,No
+4.77,Pharmacy,Evening,POS Terminal,No
+157.82,Fuel,Afternoon,Mobile,No
+191.67,Travel,Night,Desktop,Yes
+91.13,Grocery,Night,Mobile,No
+41.46,Clothing,Morning,POS Terminal,No
+67.87,Grocery,Evening,Mobile,No
+363.32,Online Shopping,Evening,Mobile,No
+363.17,Clothing,Morning,Mobile,No
+45.7,Clothing,Evening,Mobile,No
+110.03,Fuel,Evening,Desktop,No
+24.79,Online Shopping,Night,Mobile,Yes
+37.56,Restaurant,Afternoon,Desktop,No
+74.18,Restaurant,Afternoon,Desktop,No
+394.22,Electronics,Morning,Desktop,No
+84.22,Pharmacy,Morning,Desktop,No
+385.54,Travel,Evening,Desktop,No
+29.49,Fuel,Evening,Desktop,No
+18.29,Restaurant,Afternoon,POS Terminal,No
+142.07,Electronics,Morning,Tablet,No
+324.28,Travel,Afternoon,POS Terminal,No
+88.13,Grocery,Afternoon,Mobile,No
+115.16,Travel,Morning,Tablet,No
+53.56,Grocery,Afternoon,Mobile,No
+71.84,Online Shopping,Afternoon,Mobile,No
+32.11,Travel,Evening,Desktop,No
+9.11,Grocery,Afternoon,Desktop,No
+87.0,Fuel,Morning,Mobile,No
+29.74,Fuel,Evening,Mobile,No
+5.27,Online Shopping,Night,POS Terminal,No
+151.22,Clothing,Afternoon,POS Terminal,No
+71.02,Restaurant,Afternoon,Desktop,No
+103.22,Pharmacy,Morning,Mobile,No
+111.49,Clothing,Night,POS Terminal,No
+12.02,Electronics,Night,Desktop,No
+29.5,Electronics,Morning,Mobile,No
+29.39,Fuel,Evening,POS Terminal,No
+61.49,Travel,Night,Mobile,No
+20.31,Travel,Afternoon,Mobile,No
+45.29,Restaurant,Afternoon,Desktop,No
+55.98,Fuel,Morning,POS Terminal,No
+47.94,Clothing,Morning,Mobile,No
+7.44,Grocery,Evening,Mobile,No
+16.47,Electronics,Afternoon,Mobile,No
+71.72,Online Shopping,Afternoon,POS Terminal,No
+142.99,Electronics,Evening,Tablet,No
+84.09,Electronics,Afternoon,Mobile,No
+44.06,Clothing,Afternoon,POS Terminal,No
+650.09,Grocery,Afternoon,POS Terminal,No
+56.8,Fuel,Morning,Mobile,No
+7.44,Electronics,Night,POS Terminal,No
+26.95,Grocery,Afternoon,POS Terminal,No
+12.18,Grocery,Night,POS Terminal,No
+83.73,Pharmacy,Evening,Desktop,No
+57.14,Electronics,Morning,Mobile,No
+35.49,Online Shopping,Evening,Mobile,No
+14.41,Online Shopping,Afternoon,Tablet,No
+415.26,Clothing,Night,Tablet,No
+30.21,Online Shopping,Night,Desktop,No
+50.61,Pharmacy,Evening,Mobile,No
+13.84,Pharmacy,Evening,Mobile,No
+15.25,Online Shopping,Morning,POS Terminal,No
+94.08,Restaurant,Morning,Desktop,No
+34.65,Grocery,Night,Mobile,No
+63.54,Electronics,Evening,POS Terminal,No
+12.47,Restaurant,Morning,POS Terminal,No
+7.56,Clothing,Evening,Tablet,No
+130.48,Restaurant,Evening,Desktop,No
+49.59,Travel,Evening,Mobile,No
+91.41,Clothing,Afternoon,POS Terminal,No
+279.92,Grocery,Morning,Mobile,No
+58.11,Grocery,Evening,POS Terminal,No
+16.03,Pharmacy,Afternoon,Desktop,No
+27.2,Fuel,Morning,Desktop,No
+17.9,Grocery,Evening,Mobile,No
+35.95,Pharmacy,Evening,Mobile,No
+33.76,Online Shopping,Afternoon,POS Terminal,No
+22.73,Restaurant,Evening,Desktop,No
+22.23,Online Shopping,Evening,Tablet,No
+25.03,Fuel,Morning,Mobile,No
+58.04,Electronics,Afternoon,POS Terminal,No
+17.38,Restaurant,Night,Desktop,No
+59.21,Online Shopping,Morning,Tablet,No
+140.16,Clothing,Afternoon,Desktop,No
+54.23,Electronics,Morning,Mobile,No
+41.34,Travel,Morning,Tablet,No
+79.53,Clothing,Evening,Mobile,No
+81.9,Fuel,Morning,POS Terminal,No
+10.2,Travel,Night,POS Terminal,No
+96.03,Electronics,Evening,Mobile,No
+104.99,Restaurant,Night,Desktop,No
+113.46,Restaurant,Afternoon,POS Terminal,No
+57.33,Clothing,Evening,POS Terminal,No
+65.8,Restaurant,Afternoon,Desktop,No
+55.11,Travel,Afternoon,Mobile,No
+56.14,Pharmacy,Morning,Desktop,No
+66.46,Grocery,Morning,Mobile,No
+47.31,Grocery,Evening,Mobile,No
+21.72,Grocery,Afternoon,Desktop,No
+45.71,Travel,Morning,POS Terminal,No
+33.87,Restaurant,Morning,Mobile,No
+101.53,Online Shopping,Afternoon,POS Terminal,No
+182.87,Fuel,Morning,Mobile,No
+22.11,Grocery,Evening,Desktop,No
+28.06,Travel,Morning,Tablet,No
+14.61,Electronics,Morning,Mobile,No
+135.72,Grocery,Night,POS Terminal,No
+56.12,Grocery,Night,POS Terminal,No
+84.21,Clothing,Night,POS Terminal,No
+32.34,Pharmacy,Evening,Desktop,No
+130.7,Grocery,Morning,Tablet,No
+33.26,Restaurant,Afternoon,Desktop,No
+38.74,Fuel,Morning,Mobile,No
+53.07,Online Shopping,Night,Mobile,No
+59.18,Electronics,Night,Desktop,No
+28.81,Clothing,Morning,Mobile,No
+67.26,Grocery,Evening,Desktop,No
+118.14,Pharmacy,Evening,Desktop,No
+31.68,Online Shopping,Night,Mobile,No
+66.86,Grocery,Morning,Tablet,No
+42.07,Restaurant,Afternoon,Mobile,No
+10.92,Online Shopping,Evening,Mobile,Yes
+33.91,Electronics,Afternoon,Desktop,No
+64.63,Restaurant,Morning,Desktop,No
+86.79,Restaurant,Evening,Mobile,No
+70.69,Online Shopping,Afternoon,POS Terminal,No
+31.0,Clothing,Morning,POS Terminal,No
+50.4,Grocery,Night,Mobile,No
+247.3,Pharmacy,Afternoon,Mobile,No
+62.51,Grocery,Night,Mobile,No
+55.28,Grocery,Night,Desktop,No
+15.63,Electronics,Night,Desktop,No
+166.0,Pharmacy,Afternoon,Mobile,No
+102.14,Fuel,Afternoon,Mobile,No
+119.61,Electronics,Afternoon,Tablet,No
+23.45,Online Shopping,Afternoon,Desktop,No
+104.78,Electronics,Afternoon,POS Terminal,No
+57.15,Grocery,Evening,Mobile,No
+21.56,Clothing,Evening,Desktop,No
+41.99,Fuel,Afternoon,Mobile,No
+46.22,Online Shopping,Night,Mobile,Yes
+57.28,Grocery,Afternoon,Mobile,No
+25.08,Fuel,Afternoon,Mobile,No
+130.2,Grocery,Evening,Mobile,No
+81.26,Restaurant,Afternoon,Desktop,No
+59.17,Pharmacy,Afternoon,POS Terminal,No
+202.75,Fuel,Morning,POS Terminal,No
+43.05,Grocery,Morning,Desktop,No
+65.34,Online Shopping,Morning,POS Terminal,No
+82.76,Grocery,Afternoon,Desktop,No
+105.28,Pharmacy,Night,Mobile,No
+53.31,Restaurant,Afternoon,Mobile,No
+135.39,Fuel,Afternoon,Desktop,No
+27.69,Clothing,Night,POS Terminal,No
+159.21,Restaurant,Evening,Mobile,No
+29.62,Clothing,Evening,Mobile,No
+60.84,Online Shopping,Morning,POS Terminal,No
+66.07,Online Shopping,Night,Mobile,No
+29.01,Fuel,Evening,Desktop,No
+165.01,Grocery,Afternoon,POS Terminal,No
+12.77,Clothing,Morning,Mobile,No
+42.32,Fuel,Afternoon,Mobile,No
+84.06,Pharmacy,Evening,Mobile,No
+11.21,Online Shopping,Evening,Mobile,No
+36.67,Travel,Morning,POS Terminal,No
+23.35,Restaurant,Morning,Mobile,No
+55.26,Fuel,Afternoon,Mobile,No
+58.98,Fuel,Evening,Desktop,No
+79.2,Clothing,Night,Desktop,Yes
+163.68,Restaurant,Night,Tablet,No
+50.23,Restaurant,Evening,Mobile,No
+58.74,Pharmacy,Evening,Desktop,No
+89.33,Pharmacy,Evening,Mobile,No
+18.29,Online Shopping,Morning,Desktop,No
+50.57,Electronics,Night,Mobile,No
+16.7,Electronics,Evening,POS Terminal,No
+28.99,Electronics,Evening,Mobile,Yes
+96.92,Online Shopping,Evening,POS Terminal,No
+67.34,Restaurant,Afternoon,Mobile,No
+61.4,Pharmacy,Morning,POS Terminal,No
+45.51,Fuel,Morning,Mobile,No
+93.37,Clothing,Morning,Mobile,No
+271.31,Electronics,Morning,POS Terminal,No
+139.66,Restaurant,Afternoon,Desktop,No
+378.35,Restaurant,Night,Tablet,No
+151.76,Grocery,Morning,Mobile,No
+28.86,Online Shopping,Night,Mobile,Yes
+5.22,Grocery,Night,Mobile,No
+55.22,Restaurant,Afternoon,POS Terminal,No
+174.77,Grocery,Morning,POS Terminal,No
+77.03,Online Shopping,Afternoon,Tablet,No
+143.91,Restaurant,Afternoon,Desktop,No
+190.46,Fuel,Night,Mobile,No
+68.15,Online Shopping,Morning,POS Terminal,Yes
+110.98,Grocery,Night,POS Terminal,No
+9.52,Grocery,Evening,Desktop,Yes
+30.33,Online Shopping,Afternoon,POS Terminal,No
+52.9,Restaurant,Evening,Desktop,No
+71.91,Travel,Evening,Mobile,No
+40.47,Clothing,Night,Tablet,No
+39.27,Restaurant,Morning,Mobile,No
+49.52,Clothing,Morning,Mobile,No
+30.14,Clothing,Morning,Tablet,No
+14.84,Travel,Evening,POS Terminal,No
+96.38,Online Shopping,Evening,POS Terminal,No
+13.32,Travel,Morning,POS Terminal,No
+46.72,Restaurant,Morning,Desktop,No
+69.34,Online Shopping,Evening,Desktop,No
+13.46,Online Shopping,Evening,Desktop,No
+25.38,Restaurant,Evening,POS Terminal,No
+172.99,Electronics,Evening,Tablet,No
+11.22,Fuel,Night,Desktop,No
+143.13,Fuel,Morning,Mobile,No
+14.97,Clothing,Morning,Desktop,No
+24.18,Travel,Evening,Mobile,No
+127.26,Online Shopping,Afternoon,POS Terminal,No
+102.38,Pharmacy,Evening,Desktop,No
+104.96,Restaurant,Evening,Mobile,No
+27.02,Electronics,Night,Mobile,No
+11.4,Online Shopping,Afternoon,Desktop,No
+19.87,Electronics,Morning,POS Terminal,No
+95.84,Electronics,Evening,Mobile,No
+89.71,Clothing,Night,Mobile,No
+104.36,Online Shopping,Evening,Desktop,Yes
+52.96,Clothing,Evening,Desktop,Yes
+176.1,Restaurant,Afternoon,Desktop,No
+30.07,Restaurant,Night,Mobile,No
+49.22,Electronics,Afternoon,Desktop,No
+67.46,Electronics,Morning,Tablet,No
+199.03,Grocery,Evening,Desktop,No
+232.93,Online Shopping,Morning,Mobile,No
+55.11,Clothing,Evening,Mobile,No
+248.38,Restaurant,Evening,Desktop,No
+272.9,Clothing,Evening,Mobile,No
+34.44,Grocery,Afternoon,Desktop,No
+47.05,Fuel,Night,POS Terminal,No
+92.04,Electronics,Morning,POS Terminal,No
+106.63,Clothing,Evening,Mobile,No
+12.49,Grocery,Evening,Mobile,No
+9.28,Fuel,Evening,POS Terminal,No
+184.89,Electronics,Morning,Desktop,No
+228.16,Clothing,Night,POS Terminal,No
+11.73,Restaurant,Evening,Desktop,No
+63.78,Electronics,Afternoon,Mobile,No
+160.19,Restaurant,Afternoon,Desktop,No
+72.88,Electronics,Evening,Tablet,No
+71.02,Electronics,Evening,POS Terminal,No
+100.09,Pharmacy,Afternoon,POS Terminal,No
+10.73,Restaurant,Afternoon,POS Terminal,No
+64.97,Electronics,Afternoon,POS Terminal,No
+110.29,Restaurant,Night,POS Terminal,No
+39.12,Restaurant,Afternoon,Desktop,No
+28.35,Online Shopping,Afternoon,Desktop,No
+65.35,Fuel,Night,POS Terminal,No
+27.27,Electronics,Morning,Tablet,No
+54.85,Restaurant,Afternoon,POS Terminal,No
+41.27,Pharmacy,Evening,Mobile,No
+50.67,Pharmacy,Afternoon,Tablet,No
+220.15,Online Shopping,Night,Desktop,No
+10.88,Online Shopping,Morning,POS Terminal,No
+68.58,Electronics,Night,Desktop,No
+30.11,Restaurant,Afternoon,POS Terminal,No
+38.88,Travel,Morning,POS Terminal,No
+185.04,Grocery,Evening,Mobile,No
+206.63,Restaurant,Afternoon,Mobile,No
+45.22,Grocery,Morning,POS Terminal,No
+12.27,Travel,Morning,Mobile,Yes
+22.71,Electronics,Evening,Tablet,No
+83.18,Travel,Evening,POS Terminal,No
+21.22,Online Shopping,Morning,POS Terminal,No
+76.73,Clothing,Evening,Desktop,No
+99.54,Grocery,Night,POS Terminal,No
+60.2,Fuel,Afternoon,Desktop,No
+163.44,Grocery,Evening,Mobile,No
+25.3,Online Shopping,Afternoon,Tablet,No
+18.05,Pharmacy,Evening,Mobile,No
+24.46,Restaurant,Afternoon,Desktop,No
+94.67,Clothing,Morning,Desktop,No
+132.84,Electronics,Evening,Mobile,No
+76.16,Grocery,Evening,POS Terminal,No
+19.73,Restaurant,Evening,Mobile,No
+30.26,Electronics,Morning,Tablet,No
+30.27,Online Shopping,Morning,Desktop,No
+124.28,Electronics,Afternoon,Desktop,No
+512.62,Online Shopping,Afternoon,Desktop,Yes
+196.14,Travel,Afternoon,Desktop,No
+59.16,Online Shopping,Morning,Mobile,No
+192.03,Fuel,Evening,Desktop,No
+96.96,Clothing,Afternoon,Desktop,No
+43.79,Restaurant,Morning,Mobile,No
+59.88,Fuel,Night,Desktop,No
+33.64,Restaurant,Morning,Mobile,No
+54.93,Electronics,Afternoon,Mobile,No
+111.8,Grocery,Afternoon,Desktop,No
+55.03,Grocery,Morning,POS Terminal,No
+454.79,Clothing,Evening,Desktop,No
+83.04,Clothing,Evening,Mobile,No
+58.21,Clothing,Night,Mobile,No
+31.03,Clothing,Night,Mobile,No
+125.16,Grocery,Evening,Desktop,No
+27.15,Electronics,Morning,POS Terminal,No
+25.63,Grocery,Evening,Mobile,No
+21.69,Online Shopping,Afternoon,Desktop,No
+88.8,Electronics,Night,Desktop,No
+60.31,Fuel,Morning,Mobile,No
+76.47,Electronics,Morning,POS Terminal,No
+54.51,Fuel,Night,POS Terminal,No
+41.16,Travel,Night,Mobile,No
+31.74,Grocery,Morning,Mobile,No
+58.37,Clothing,Evening,Mobile,No
+130.07,Fuel,Evening,Mobile,No
+55.54,Online Shopping,Night,Mobile,No
+54.55,Online Shopping,Evening,Tablet,No
+258.87,Electronics,Evening,Mobile,No
+18.5,Grocery,Morning,Desktop,No
+69.08,Pharmacy,Afternoon,Mobile,No
+148.63,Online Shopping,Night,Mobile,No
+182.8,Online Shopping,Evening,Mobile,No
+55.74,Online Shopping,Morning,Mobile,No
+78.19,Pharmacy,Evening,POS Terminal,No
+42.5,Clothing,Afternoon,Mobile,No
+60.14,Restaurant,Afternoon,Desktop,No
+70.72,Pharmacy,Afternoon,Desktop,No
+30.59,Electronics,Night,Mobile,No
+53.19,Grocery,Evening,Mobile,No
+17.41,Travel,Evening,Desktop,No
+50.59,Online Shopping,Morning,POS Terminal,No
+37.34,Online Shopping,Evening,POS Terminal,No
+94.12,Electronics,Evening,Mobile,No
+28.46,Pharmacy,Afternoon,Mobile,No
+157.85,Online Shopping,Morning,Desktop,No
+36.85,Online Shopping,Night,POS Terminal,No
+405.78,Online Shopping,Morning,Mobile,No
+33.73,Travel,Afternoon,POS Terminal,No
+34.76,Restaurant,Night,POS Terminal,No
+28.56,Clothing,Morning,Desktop,No
+17.21,Electronics,Night,Mobile,No
+19.2,Travel,Evening,Desktop,No
+50.32,Electronics,Afternoon,POS Terminal,No
+25.63,Online Shopping,Evening,Desktop,No
+85.15,Electronics,Morning,Mobile,No
+25.33,Restaurant,Morning,Mobile,No
+36.48,Online Shopping,Afternoon,POS Terminal,No
+446.32,Grocery,Evening,Tablet,No
+79.04,Travel,Afternoon,Mobile,No
+14.36,Grocery,Evening,POS Terminal,No
+12.6,Pharmacy,Morning,Mobile,No
+66.36,Grocery,Afternoon,Mobile,No
+25.29,Clothing,Night,Mobile,No
+121.12,Online Shopping,Evening,Desktop,No
+31.25,Grocery,Night,Desktop,No
+106.06,Clothing,Morning,Tablet,No
+61.07,Grocery,Night,Desktop,No
+215.63,Grocery,Morning,Mobile,No
+47.93,Grocery,Morning,Mobile,No
+97.95,Online Shopping,Afternoon,Desktop,No
+77.55,Grocery,Evening,POS Terminal,No
+57.06,Online Shopping,Afternoon,POS Terminal,No
+135.08,Grocery,Afternoon,Mobile,No
+27.84,Online Shopping,Evening,Mobile,Yes
+111.08,Electronics,Afternoon,Mobile,No
+25.21,Online Shopping,Evening,Mobile,No
+529.01,Online Shopping,Afternoon,Desktop,No
+86.89,Grocery,Morning,Mobile,No
+25.93,Fuel,Night,Mobile,No
+98.03,Electronics,Evening,Mobile,No
+113.71,Pharmacy,Night,Desktop,No
+15.28,Restaurant,Evening,Mobile,No
+23.71,Restaurant,Morning,Mobile,No
+27.15,Restaurant,Morning,Mobile,No
+18.06,Clothing,Night,Mobile,No
+146.79,Online Shopping,Evening,Tablet,No
+82.08,Fuel,Evening,Mobile,No
+51.82,Grocery,Evening,Mobile,No
+17.83,Grocery,Afternoon,Desktop,No
+58.71,Restaurant,Night,Desktop,No
+25.09,Restaurant,Night,Mobile,No
+15.88,Clothing,Morning,Tablet,Yes
+36.16,Online Shopping,Night,Mobile,No
+20.51,Online Shopping,Morning,Mobile,No
+82.46,Grocery,Morning,Mobile,No
+63.94,Travel,Evening,Desktop,No
+39.85,Restaurant,Night,Mobile,Yes
+40.98,Electronics,Afternoon,Mobile,No
+35.99,Electronics,Afternoon,Desktop,No
+27.23,Grocery,Evening,Desktop,No
+10.7,Travel,Morning,Mobile,Yes
+38.87,Fuel,Afternoon,Desktop,No
+29.09,Online Shopping,Afternoon,Desktop,No
+22.78,Online Shopping,Afternoon,Mobile,No
+33.26,Grocery,Night,Desktop,No
+62.1,Grocery,Afternoon,Desktop,No
+753.88,Restaurant,Afternoon,POS Terminal,No
+37.44,Restaurant,Evening,Mobile,No
+137.6,Restaurant,Morning,Mobile,No
+105.4,Grocery,Night,Tablet,No
+118.34,Online Shopping,Morning,Desktop,No
+43.73,Clothing,Evening,POS Terminal,No
+57.27,Restaurant,Evening,Mobile,No
+13.68,Grocery,Morning,Mobile,No
+15.67,Grocery,Night,POS Terminal,No
+25.04,Fuel,Afternoon,Mobile,No
+40.72,Clothing,Evening,POS Terminal,No
+22.95,Electronics,Evening,Mobile,No
+24.8,Grocery,Afternoon,Desktop,No
+70.64,Fuel,Afternoon,POS Terminal,No
+33.24,Fuel,Evening,POS Terminal,Yes
+24.04,Grocery,Evening,POS Terminal,No
+30.92,Grocery,Afternoon,POS Terminal,Yes
+14.63,Electronics,Evening,POS Terminal,No
+22.42,Fuel,Afternoon,POS Terminal,No
+11.25,Fuel,Afternoon,Desktop,No
+133.5,Clothing,Afternoon,Desktop,No
+39.98,Restaurant,Evening,Tablet,No
+52.76,Electronics,Evening,Desktop,No
+21.33,Online Shopping,Evening,Mobile,No
+155.11,Fuel,Afternoon,POS Terminal,Yes
+597.22,Online Shopping,Evening,Tablet,No
+107.09,Online Shopping,Night,Mobile,No
+18.41,Clothing,Evening,POS Terminal,No
+280.41,Restaurant,Afternoon,POS Terminal,No
+139.78,Fuel,Afternoon,Desktop,No
+52.87,Pharmacy,Morning,Desktop,No
+189.15,Grocery,Evening,Tablet,No
+105.25,Grocery,Night,Mobile,No
+82.91,Electronics,Afternoon,Mobile,No
+121.02,Grocery,Night,POS Terminal,No
+17.94,Restaurant,Evening,Mobile,No
+55.46,Online Shopping,Evening,Desktop,No
+114.8,Electronics,Evening,POS Terminal,No
+44.63,Pharmacy,Evening,Mobile,No
+185.8,Restaurant,Afternoon,Mobile,No
+90.51,Travel,Evening,Mobile,No
+62.63,Online Shopping,Evening,POS Terminal,No
+22.62,Travel,Evening,Mobile,No
+73.94,Grocery,Night,Mobile,No
+95.42,Electronics,Afternoon,Mobile,No
+24.97,Grocery,Morning,Mobile,No
+49.63,Online Shopping,Evening,Mobile,No
+81.5,Online Shopping,Morning,Mobile,No
+27.33,Online Shopping,Afternoon,Mobile,No
+43.53,Restaurant,Evening,POS Terminal,No
+88.52,Grocery,Evening,POS Terminal,No
+120.04,Grocery,Morning,POS Terminal,No
+27.05,Electronics,Evening,Mobile,Yes
+176.64,Travel,Afternoon,Mobile,No
+112.53,Electronics,Afternoon,Mobile,No
+52.55,Grocery,Afternoon,Mobile,No
+87.7,Electronics,Night,POS Terminal,No
+51.81,Fuel,Morning,Mobile,No
+27.67,Fuel,Afternoon,Desktop,No
+79.91,Pharmacy,Evening,Mobile,No
+12.08,Online Shopping,Afternoon,Mobile,No
+188.57,Grocery,Night,Mobile,No
+106.54,Grocery,Morning,Desktop,No
+36.82,Restaurant,Morning,Mobile,No
+150.33,Pharmacy,Evening,Mobile,No
+32.03,Grocery,Evening,Mobile,No
+56.79,Pharmacy,Night,POS Terminal,No
+150.21,Pharmacy,Evening,Tablet,No
+43.64,Online Shopping,Night,Desktop,No
+224.77,Travel,Morning,POS Terminal,No
+183.03,Clothing,Evening,POS Terminal,No
+67.91,Clothing,Evening,Mobile,No
+44.79,Electronics,Night,Mobile,Yes
+76.87,Online Shopping,Night,Mobile,No
+55.04,Grocery,Afternoon,Desktop,No
+85.43,Fuel,Afternoon,Mobile,No
+22.42,Clothing,Morning,Mobile,No
+88.0,Travel,Afternoon,Desktop,No
+19.48,Clothing,Evening,POS Terminal,No
+50.77,Restaurant,Morning,Tablet,No
+30.13,Grocery,Night,POS Terminal,No
+25.59,Clothing,Morning,POS Terminal,No
+46.91,Electronics,Morning,Mobile,No
+96.35,Online Shopping,Evening,Desktop,No
+104.98,Grocery,Afternoon,Mobile,No
+98.69,Grocery,Evening,Desktop,No
+66.3,Restaurant,Evening,Mobile,No
+99.1,Fuel,Afternoon,Desktop,No
+36.06,Travel,Afternoon,Desktop,No
+28.68,Restaurant,Afternoon,Mobile,No
+13.24,Restaurant,Afternoon,Desktop,No
+31.91,Restaurant,Morning,Tablet,No
+46.11,Online Shopping,Evening,Desktop,No
+104.11,Online Shopping,Afternoon,Mobile,No
+119.82,Fuel,Evening,Mobile,No
+17.42,Restaurant,Morning,Tablet,Yes
+25.27,Online Shopping,Night,Mobile,No
+11.31,Electronics,Afternoon,Desktop,No
+41.27,Grocery,Night,Mobile,Yes
+203.65,Clothing,Afternoon,Mobile,No
+92.49,Online Shopping,Night,Desktop,No
+41.63,Pharmacy,Afternoon,POS Terminal,No
+5.86,Restaurant,Night,Desktop,No
+68.54,Fuel,Morning,Mobile,No
+38.08,Online Shopping,Afternoon,Desktop,No
+42.3,Pharmacy,Evening,Desktop,No
+41.28,Pharmacy,Afternoon,Mobile,No
+20.98,Restaurant,Afternoon,Desktop,No
+184.28,Fuel,Morning,POS Terminal,No
+47.27,Pharmacy,Night,Mobile,No
+58.74,Restaurant,Afternoon,Mobile,No
+27.41,Online Shopping,Morning,Desktop,No
+59.02,Electronics,Morning,Desktop,No
+76.37,Grocery,Afternoon,POS Terminal,No
+12.7,Clothing,Morning,Tablet,No
+88.1,Clothing,Afternoon,Mobile,No
+18.41,Online Shopping,Afternoon,Mobile,No
+18.06,Grocery,Morning,Desktop,No
+156.09,Restaurant,Morning,Mobile,No
+43.69,Grocery,Evening,Desktop,No
+22.24,Online Shopping,Afternoon,Mobile,No
+31.78,Restaurant,Night,POS Terminal,No
+44.86,Grocery,Morning,Mobile,No
+22.54,Restaurant,Morning,Mobile,No
+17.77,Pharmacy,Afternoon,Mobile,No
+65.9,Grocery,Evening,Mobile,No
+96.15,Clothing,Evening,Mobile,No
+16.13,Restaurant,Evening,Mobile,No
+138.98,Fuel,Evening,POS Terminal,No
+57.85,Online Shopping,Night,Desktop,No
+64.59,Online Shopping,Morning,Desktop,No
+10.23,Pharmacy,Evening,Mobile,No
+51.61,Grocery,Afternoon,POS Terminal,No
+28.62,Electronics,Evening,Mobile,No
+170.58,Restaurant,Evening,Desktop,No
+23.44,Clothing,Evening,Mobile,No
+65.79,Grocery,Morning,Desktop,No
+71.22,Online Shopping,Morning,POS Terminal,No
+43.93,Fuel,Morning,Mobile,No
+21.0,Restaurant,Afternoon,Mobile,No
+22.67,Online Shopping,Afternoon,Mobile,No
+129.01,Online Shopping,Morning,Mobile,No
+116.86,Pharmacy,Morning,Mobile,No
+41.67,Online Shopping,Night,Tablet,No
+67.9,Restaurant,Night,Mobile,No
+196.84,Online Shopping,Afternoon,POS Terminal,No
+74.26,Travel,Evening,Desktop,No
+31.59,Pharmacy,Afternoon,Mobile,No
+36.88,Pharmacy,Night,Mobile,No
+353.9,Restaurant,Night,POS Terminal,No
+48.01,Restaurant,Afternoon,Desktop,No
+47.44,Pharmacy,Evening,Tablet,No
+50.18,Grocery,Afternoon,Mobile,No
+113.97,Online Shopping,Afternoon,Desktop,No
+134.83,Online Shopping,Night,Mobile,No
+27.1,Electronics,Afternoon,Desktop,No
+47.76,Online Shopping,Morning,Mobile,No
+5.93,Restaurant,Evening,POS Terminal,No
+113.47,Travel,Evening,Desktop,No
+27.23,Pharmacy,Morning,Tablet,No
+57.53,Clothing,Morning,POS Terminal,No
+87.16,Restaurant,Evening,Mobile,No
+63.14,Electronics,Morning,Desktop,No
+6.99,Grocery,Evening,Mobile,No
+87.77,Travel,Morning,POS Terminal,No
+142.29,Electronics,Afternoon,Tablet,No
+101.77,Restaurant,Evening,Mobile,No
+128.84,Online Shopping,Morning,Mobile,No
+28.46,Electronics,Evening,POS Terminal,No
+176.87,Electronics,Morning,POS Terminal,No
+1028.59,Grocery,Afternoon,Mobile,No
+59.16,Travel,Afternoon,POS Terminal,No
+187.98,Electronics,Morning,POS Terminal,No
+74.22,Fuel,Morning,Mobile,No
+17.66,Grocery,Afternoon,Mobile,No
+20.76,Clothing,Afternoon,POS Terminal,No
+91.47,Restaurant,Evening,Desktop,No
+21.97,Clothing,Evening,Desktop,No
+28.0,Grocery,Night,Mobile,No
+53.27,Grocery,Evening,Mobile,No
+331.43,Grocery,Morning,POS Terminal,No
+161.73,Grocery,Morning,Mobile,No
+71.56,Fuel,Evening,Desktop,No
+177.88,Restaurant,Night,Tablet,Yes
+40.77,Grocery,Afternoon,Desktop,No
+49.3,Restaurant,Afternoon,POS Terminal,No
+39.31,Clothing,Night,POS Terminal,No
+30.39,Restaurant,Morning,Desktop,No
+117.82,Grocery,Evening,Tablet,No
+155.23,Clothing,Afternoon,Mobile,No
+94.13,Grocery,Afternoon,Mobile,No
+22.39,Grocery,Morning,Desktop,No
+83.57,Travel,Afternoon,POS Terminal,No
+82.27,Grocery,Morning,Desktop,No
+141.17,Clothing,Afternoon,Mobile,No
+36.72,Restaurant,Night,Desktop,No
+73.06,Online Shopping,Afternoon,Mobile,No
+76.36,Restaurant,Evening,Mobile,No
+44.54,Electronics,Morning,POS Terminal,No
+107.57,Electronics,Evening,Desktop,No
+30.63,Grocery,Evening,Tablet,No
+26.16,Restaurant,Afternoon,Desktop,No
+31.17,Travel,Evening,Mobile,No
+29.55,Grocery,Afternoon,Mobile,No
+323.09,Fuel,Morning,POS Terminal,No
+56.65,Travel,Afternoon,Mobile,Yes
+34.44,Grocery,Afternoon,Desktop,No
+15.31,Electronics,Afternoon,Desktop,No
+81.55,Electronics,Afternoon,Mobile,No
+200.19,Fuel,Evening,Desktop,No
+36.59,Electronics,Morning,Mobile,No
+50.96,Clothing,Afternoon,Mobile,No
+8.03,Restaurant,Evening,Mobile,No
+58.89,Online Shopping,Afternoon,Desktop,No
+40.12,Grocery,Afternoon,POS Terminal,No
+39.88,Clothing,Morning,Mobile,No
+46.89,Clothing,Night,Mobile,No
+20.78,Grocery,Evening,Desktop,No
+48.79,Pharmacy,Afternoon,POS Terminal,No
+81.74,Electronics,Afternoon,POS Terminal,No
+91.78,Electronics,Afternoon,Desktop,No
+21.89,Grocery,Afternoon,Mobile,No
+36.79,Pharmacy,Morning,POS Terminal,No
+30.48,Restaurant,Afternoon,Mobile,No
+67.23,Travel,Evening,Mobile,No
+102.97,Grocery,Afternoon,Mobile,No
+71.14,Travel,Morning,Mobile,No
+16.31,Pharmacy,Evening,Tablet,No
+16.74,Electronics,Evening,Desktop,No
+85.58,Restaurant,Morning,Desktop,No
+38.11,Grocery,Morning,Mobile,No
+8.72,Restaurant,Afternoon,Mobile,No
+78.3,Online Shopping,Morning,Mobile,Yes
+44.26,Online Shopping,Evening,Mobile,No
+32.18,Grocery,Night,Tablet,No
+52.18,Travel,Evening,Mobile,Yes
+54.04,Restaurant,Afternoon,Desktop,No
+28.86,Fuel,Morning,POS Terminal,No
+67.97,Restaurant,Evening,Mobile,No
+52.69,Clothing,Evening,Tablet,No
+230.37,Online Shopping,Morning,POS Terminal,No
+25.33,Electronics,Night,Mobile,No
+36.35,Fuel,Evening,Mobile,No
+137.38,Online Shopping,Afternoon,Tablet,No
+103.25,Grocery,Night,POS Terminal,No
+47.28,Restaurant,Afternoon,Mobile,No
+108.61,Restaurant,Morning,Desktop,No
+106.44,Pharmacy,Evening,Mobile,No
+132.07,Electronics,Afternoon,Mobile,No
+184.34,Electronics,Morning,Desktop,No
+54.24,Grocery,Morning,Mobile,No
+98.2,Grocery,Night,Mobile,No
+88.23,Fuel,Evening,Desktop,No
+61.32,Grocery,Night,Mobile,No
+74.04,Restaurant,Evening,Mobile,No
+106.99,Grocery,Afternoon,Desktop,No
+29.25,Pharmacy,Morning,Mobile,No
+4.01,Electronics,Morning,Desktop,No
+79.76,Grocery,Night,POS Terminal,No
+71.14,Online Shopping,Afternoon,POS Terminal,No
+6.87,Pharmacy,Afternoon,Tablet,No
+61.96,Pharmacy,Evening,Mobile,No
+195.66,Restaurant,Night,POS Terminal,No
+203.16,Fuel,Afternoon,Mobile,No
+103.91,Grocery,Evening,Mobile,No
+272.3,Clothing,Morning,Desktop,No
+49.49,Restaurant,Afternoon,Mobile,No
+37.81,Online Shopping,Afternoon,Mobile,No
+34.19,Online Shopping,Afternoon,Mobile,No
+90.22,Electronics,Evening,POS Terminal,Yes
+260.75,Grocery,Morning,Desktop,No
+22.68,Electronics,Morning,Mobile,No
+71.25,Pharmacy,Morning,Mobile,No
+32.63,Restaurant,Afternoon,POS Terminal,No
+52.67,Grocery,Afternoon,POS Terminal,No
+44.66,Restaurant,Afternoon,Desktop,No
+61.79,Electronics,Evening,Tablet,Yes
+24.45,Restaurant,Morning,Mobile,No
+465.26,Electronics,Afternoon,Desktop,No
+27.97,Online Shopping,Night,POS Terminal,No
+62.1,Grocery,Afternoon,Tablet,No
+24.57,Clothing,Morning,Mobile,No
+32.2,Pharmacy,Afternoon,POS Terminal,No
+46.26,Restaurant,Evening,POS Terminal,No
+29.03,Restaurant,Afternoon,Desktop,No
+136.63,Clothing,Morning,Desktop,No
+68.59,Restaurant,Evening,Desktop,No
+27.5,Online Shopping,Afternoon,Mobile,No
+25.78,Travel,Evening,POS Terminal,No
+69.71,Travel,Evening,Mobile,Yes
+40.32,Grocery,Night,Mobile,No
+71.96,Restaurant,Afternoon,Mobile,No
+8.13,Grocery,Morning,POS Terminal,No
+108.99,Grocery,Night,Mobile,No
+51.08,Grocery,Afternoon,Mobile,No
+22.35,Travel,Morning,Desktop,No
+16.2,Restaurant,Afternoon,Desktop,No
+23.6,Online Shopping,Evening,Desktop,No
+213.88,Fuel,Morning,Mobile,No
+15.28,Fuel,Evening,POS Terminal,No
+40.88,Fuel,Morning,POS Terminal,No
+17.99,Electronics,Afternoon,Tablet,No
+26.5,Pharmacy,Afternoon,POS Terminal,No
+55.15,Pharmacy,Evening,Tablet,No
+101.81,Online Shopping,Morning,Mobile,No
+112.08,Clothing,Evening,Mobile,No
+86.6,Fuel,Morning,Mobile,No
+293.08,Restaurant,Morning,Mobile,No
+39.3,Electronics,Evening,POS Terminal,No
+270.09,Online Shopping,Afternoon,Mobile,No
+30.83,Electronics,Morning,POS Terminal,No
+37.16,Restaurant,Evening,POS Terminal,No
+10.43,Online Shopping,Evening,Mobile,No
+9.85,Electronics,Night,Mobile,No
+23.28,Online Shopping,Morning,Mobile,No
+117.57,Electronics,Afternoon,Mobile,Yes
+46.02,Online Shopping,Morning,Desktop,No
+15.71,Online Shopping,Afternoon,Mobile,No
+90.56,Clothing,Morning,POS Terminal,No
+25.42,Fuel,Evening,Mobile,No
+63.64,Grocery,Night,Mobile,No
+121.08,Online Shopping,Morning,Mobile,No
+68.8,Online Shopping,Evening,Mobile,No
+66.16,Grocery,Evening,Desktop,No
+15.69,Fuel,Afternoon,Mobile,No
+92.06,Electronics,Afternoon,Mobile,No
+57.97,Restaurant,Evening,POS Terminal,No
+106.41,Online Shopping,Afternoon,Desktop,No
+83.55,Grocery,Night,Mobile,No
+12.56,Online Shopping,Night,Mobile,No
+110.36,Travel,Morning,Mobile,No
+150.9,Electronics,Morning,POS Terminal,No
+25.16,Clothing,Afternoon,Mobile,No
+67.92,Travel,Afternoon,Mobile,No
+35.04,Grocery,Morning,Mobile,No
+177.2,Clothing,Evening,Desktop,No
+26.97,Restaurant,Afternoon,Mobile,No
+58.44,Clothing,Afternoon,Mobile,No
+93.0,Online Shopping,Evening,Mobile,Yes
+38.55,Clothing,Evening,Mobile,No
+16.42,Electronics,Evening,Mobile,No
+61.93,Clothing,Evening,Desktop,No
+64.49,Pharmacy,Afternoon,Desktop,No
+76.06,Pharmacy,Morning,Desktop,No
+51.63,Pharmacy,Evening,Mobile,No
+40.78,Grocery,Evening,POS Terminal,No
+42.33,Restaurant,Afternoon,Desktop,No
+13.41,Restaurant,Afternoon,Mobile,No
+18.54,Clothing,Morning,Mobile,No
+38.23,Pharmacy,Morning,Desktop,No
+28.21,Pharmacy,Evening,Desktop,No
+5.87,Fuel,Night,POS Terminal,No
+146.58,Electronics,Morning,Desktop,No
+15.63,Grocery,Afternoon,Mobile,No
+54.86,Fuel,Night,POS Terminal,No
+175.31,Online Shopping,Afternoon,Tablet,No
+129.88,Fuel,Evening,Tablet,No
+56.06,Grocery,Morning,Mobile,No
+56.22,Restaurant,Afternoon,Desktop,No
+42.48,Grocery,Morning,POS Terminal,No
+154.0,Restaurant,Evening,Desktop,No
+156.49,Pharmacy,Afternoon,POS Terminal,No
+30.49,Restaurant,Morning,Mobile,No
+99.86,Grocery,Morning,Mobile,No
+306.68,Grocery,Morning,Desktop,No
+84.17,Fuel,Afternoon,Desktop,No
+22.9,Grocery,Evening,Mobile,No
+56.32,Restaurant,Morning,Desktop,No
+91.6,Electronics,Night,POS Terminal,No
+221.3,Online Shopping,Morning,Desktop,No
+95.19,Restaurant,Afternoon,Mobile,No
+35.38,Restaurant,Afternoon,Desktop,No
+58.51,Pharmacy,Morning,Desktop,No
+34.52,Travel,Evening,POS Terminal,No
+81.33,Electronics,Evening,Desktop,No
+13.07,Fuel,Afternoon,Mobile,No
+18.02,Restaurant,Night,POS Terminal,No
+95.8,Fuel,Evening,POS Terminal,No
+9.03,Online Shopping,Afternoon,POS Terminal,No
+25.29,Electronics,Evening,Mobile,No
+363.95,Online Shopping,Afternoon,Mobile,No
+314.44,Travel,Night,Desktop,No
+31.0,Grocery,Evening,Desktop,No
+75.76,Grocery,Night,Desktop,No
+103.53,Electronics,Afternoon,Desktop,No
+72.13,Fuel,Morning,Mobile,No
+20.17,Fuel,Evening,Mobile,No
+24.65,Grocery,Evening,Mobile,No
+23.33,Fuel,Evening,POS Terminal,No
+34.23,Fuel,Evening,POS Terminal,No
+150.96,Electronics,Morning,Mobile,No
+172.56,Electronics,Evening,Mobile,No
+43.21,Electronics,Evening,POS Terminal,No
+34.46,Clothing,Evening,POS Terminal,No
+72.64,Travel,Morning,Desktop,No
+106.73,Pharmacy,Afternoon,POS Terminal,No
+44.88,Fuel,Night,Mobile,No
+183.53,Online Shopping,Afternoon,Tablet,No
+82.61,Pharmacy,Evening,Mobile,No
+117.67,Electronics,Morning,POS Terminal,No
+15.16,Clothing,Afternoon,Desktop,No
+140.06,Restaurant,Afternoon,Mobile,No
+60.63,Grocery,Morning,Tablet,No
+75.6,Restaurant,Afternoon,Tablet,No
+24.46,Travel,Evening,Mobile,No
+25.46,Online Shopping,Morning,Desktop,No
+29.1,Fuel,Afternoon,Mobile,Yes
+27.44,Clothing,Night,Desktop,No
+61.22,Online Shopping,Afternoon,Mobile,No
+22.68,Online Shopping,Evening,Mobile,No
+104.08,Grocery,Evening,Mobile,No
+14.92,Clothing,Evening,Mobile,No
+304.66,Restaurant,Evening,Mobile,No
+76.64,Clothing,Morning,Desktop,No
+107.38,Grocery,Morning,Tablet,No
+64.74,Grocery,Evening,POS Terminal,No
+19.92,Grocery,Morning,Desktop,No
+70.23,Online Shopping,Morning,Mobile,No
+114.19,Clothing,Morning,Mobile,No
+35.65,Pharmacy,Night,POS Terminal,No
+297.54,Travel,Evening,Mobile,No
+103.3,Pharmacy,Night,Mobile,Yes
+117.07,Electronics,Afternoon,Mobile,No
+44.12,Pharmacy,Morning,Mobile,No
+75.37,Online Shopping,Afternoon,Mobile,No
+24.75,Grocery,Morning,POS Terminal,No
+31.71,Restaurant,Morning,Desktop,No
+148.31,Electronics,Afternoon,POS Terminal,No
+17.73,Pharmacy,Afternoon,Desktop,No
+56.04,Electronics,Afternoon,Desktop,No
+34.65,Restaurant,Evening,Desktop,No
+123.31,Clothing,Evening,Desktop,No
+46.92,Grocery,Morning,Mobile,No
+59.39,Fuel,Evening,Mobile,No
+21.68,Fuel,Morning,Mobile,No
+51.17,Online Shopping,Morning,Mobile,No
+101.35,Grocery,Night,Desktop,No
+53.04,Clothing,Night,Tablet,No
+243.25,Fuel,Evening,Mobile,No
+161.32,Restaurant,Afternoon,Mobile,No
+22.12,Travel,Morning,Desktop,No
+191.58,Clothing,Evening,Mobile,No
+81.66,Grocery,Night,POS Terminal,No
+93.7,Grocery,Afternoon,Desktop,No
+55.37,Online Shopping,Evening,Mobile,No
+30.02,Restaurant,Evening,POS Terminal,No
+45.77,Fuel,Evening,Desktop,No
+90.15,Online Shopping,Morning,POS Terminal,No
+21.61,Grocery,Morning,Desktop,No
+19.27,Electronics,Morning,Tablet,No
+14.73,Travel,Afternoon,POS Terminal,No
+183.41,Restaurant,Night,Mobile,No
+27.52,Fuel,Morning,Mobile,No
+65.66,Grocery,Afternoon,Tablet,No
+52.62,Grocery,Evening,Mobile,No
+8.34,Online Shopping,Evening,POS Terminal,No
+91.1,Restaurant,Night,Desktop,No
+126.37,Travel,Night,Mobile,No
+87.92,Online Shopping,Morning,Desktop,No
+83.07,Travel,Afternoon,POS Terminal,No
+452.99,Pharmacy,Afternoon,Tablet,No
+170.71,Pharmacy,Evening,Mobile,No
+40.77,Travel,Afternoon,Desktop,No
+77.05,Grocery,Evening,Desktop,No
+82.83,Online Shopping,Morning,Mobile,No
+33.8,Grocery,Evening,Mobile,No
+63.1,Pharmacy,Night,POS Terminal,No
+46.53,Clothing,Afternoon,Mobile,No
+170.86,Pharmacy,Night,Mobile,No
+45.43,Clothing,Evening,Mobile,No
+30.32,Pharmacy,Morning,Tablet,No
+49.84,Clothing,Morning,POS Terminal,No
+64.15,Travel,Evening,Mobile,No
+76.86,Electronics,Morning,Mobile,No
+278.78,Clothing,Afternoon,Desktop,No
+54.2,Fuel,Evening,Tablet,No
+89.76,Restaurant,Morning,Mobile,No
+142.61,Online Shopping,Night,Mobile,No
+56.69,Pharmacy,Evening,Mobile,No
+34.26,Travel,Evening,Desktop,No
+63.02,Grocery,Evening,POS Terminal,No
+127.96,Online Shopping,Afternoon,Mobile,No
+85.15,Restaurant,Evening,Desktop,No
+41.31,Grocery,Afternoon,POS Terminal,No
+112.42,Online Shopping,Evening,Desktop,No
+23.46,Fuel,Evening,Mobile,No
+25.49,Grocery,Morning,Mobile,No
+95.59,Restaurant,Evening,POS Terminal,No
+11.36,Online Shopping,Morning,Desktop,No
+23.44,Restaurant,Afternoon,Mobile,No
+27.73,Restaurant,Night,Desktop,No
+15.15,Grocery,Night,POS Terminal,Yes
+81.58,Electronics,Evening,Mobile,No
+62.09,Restaurant,Evening,Mobile,No
+17.55,Online Shopping,Afternoon,Tablet,No
+41.03,Grocery,Evening,Mobile,No
+143.22,Grocery,Afternoon,Mobile,No
+85.0,Online Shopping,Afternoon,Mobile,No
+48.89,Clothing,Morning,Desktop,No
+26.01,Pharmacy,Night,Mobile,No
+3.01,Pharmacy,Evening,Mobile,No
+40.64,Restaurant,Evening,Mobile,No
+62.0,Travel,Night,Desktop,No
+472.35,Electronics,Night,Mobile,No
+32.81,Electronics,Evening,Mobile,No
+52.06,Pharmacy,Afternoon,Mobile,No
+175.66,Fuel,Morning,Desktop,No
+23.47,Pharmacy,Night,Mobile,No
+28.24,Electronics,Evening,Mobile,No
+141.2,Online Shopping,Evening,POS Terminal,No
+33.85,Travel,Afternoon,Mobile,No
+115.69,Fuel,Afternoon,Desktop,No
+79.26,Grocery,Evening,Desktop,No
+45.9,Online Shopping,Morning,Mobile,No
+39.15,Fuel,Morning,Tablet,No
+27.4,Online Shopping,Afternoon,POS Terminal,No
+53.01,Clothing,Morning,POS Terminal,No
+82.09,Grocery,Afternoon,Desktop,No
+88.61,Fuel,Afternoon,Desktop,No
+15.86,Clothing,Morning,Desktop,No
+143.5,Clothing,Afternoon,Desktop,No
+82.29,Pharmacy,Afternoon,POS Terminal,No
+80.77,Restaurant,Night,Desktop,No
+55.65,Travel,Morning,Tablet,No
+162.24,Grocery,Evening,Mobile,No
+51.89,Clothing,Morning,POS Terminal,No
+117.05,Pharmacy,Morning,Mobile,No
+44.1,Fuel,Morning,Desktop,No
